@@ -76,9 +76,13 @@ preço total R$ 10.162,58
 
 PC R$8.000,00
 
-Processador AMD Ryzen 9 7900 3.7GHz (5.4GHz Turbo), 12-Cores 24-Threads, AM5, Com Cooler Wraith Prism
-R$ 1.999,90 à vista 15% de desconto
-https://www.terabyteshop.com.br/produto/23409/processador-amd-ryzen-9-7900-37ghz-54ghz-turbo-12-cores-24-threads-am5-com-cooler-wraith-prism-100-100000590box
+Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Prism
+R$ 1.699,90 à vista 15% de desconto
+https://www.terabyteshop.com.br/produto/23411/processador-amd-ryzen-7-7700-38ghz-53ghz-turbo-8-cores-16-threads-am5-com-cooler-amd-wraith-prism-100-100000592box
+
+Water Cooler PCYES Sangue Frio 3 White Ghost, 360mm, Intel-AMD, Branco
+R$ 469,99 à vista 15% de desconto
+https://www.terabyteshop.com.br/produto/28772/water-cooler-pcyes-sangue-frio-3-white-ghost-360mm-intel-amd-branco-wcsf3360wgbr
 
 Placa Mãe MSI PRO B650M-P, Chipset B650, AMD AM5, M-ATX, DDR5
 R$ 899,90 à vista 15% de desconto
@@ -92,9 +96,10 @@ Placa de Vídeo Asus TUF Gaming NVIDIA GeForce RTX 5060 Ti OC Edition, 8GB, GDDR
 R$ 2.999,90 à vista 15% de desconto
 https://www.terabyteshop.com.br/produto/37445/placa-de-video-asus-tuf-gaming-nvidia-geforce-rtx-5060-ti-oc-edition-8gb-gddr7-dlss-ray-tracing-90yv0mr0-m0na00
 
-SSD Adata Legend 710, 2TB, M.2 2280 NVMe Leitura 2.400MBs, Gravação 1.800MBs
-R$ 799,90 à vista 15% de desconto
-https://www.terabyteshop.com.br/produto/26310/ssd-adata-legend-710-2tb-m2-2280-nvme-leitura-2400mbs-gravacao-1800mbs-aleg-710-2tcs
+SSD Adata Legend 860, 1TB, M.2 2280, PCIe NVMe, Leitura 6000MBs e Gravação 4000MBs
+R$ 449,90 à vista 15% de desconto
+https://www.terabyteshop.com.br/produto/35437/ssd-adata-legend-860-1tb-m2-2280-pcie-nvme-leitura-6000mbs-e-gravacao-4000mbs-sleg-860-1000gcs
+
 
 Fonte MSI MAG A750BN PCIE5, 750W, 80 Plus Bronze, PFC Ativo, Preto
 R$ 429,99 à vista 15% de desconto
