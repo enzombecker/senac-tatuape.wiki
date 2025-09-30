@@ -96,4 +96,11 @@ SSD Adata Legend 710, 2TB, M.2 2280 NVMe Leitura 2.400MBs, Gravação 1.800MBs
 R$ 799,90 à vista 15% de desconto
 https://www.terabyteshop.com.br/produto/26310/ssd-adata-legend-710-2tb-m2-2280-nvme-leitura-2400mbs-gravacao-1800mbs-aleg-710-2tcs
 
+Fonte MSI MAG A750BN PCIE5, 750W, 80 Plus Bronze, PFC Ativo, Preto
+R$ 429,99 à vista 15% de desconto
+https://www.terabyteshop.com.br/produto/37334/fonte-msi-mag-a750bn-pcie5-750w-80-plus-bronze-pfc-ativo-preto
+
+Gabinete Gamer Montech X5, Mid Tower, E-ATX, Sem Fonte, Com 4 Fans ARGB, Preto
+R$ 359,00 à vista 15% de desconto
+https://www.terabyteshop.com.br/produto/37138/gabinete-gamer-montech-x5-mid-tower-e-atx-sem-fonte-com-4-fans-argb-branco
 
