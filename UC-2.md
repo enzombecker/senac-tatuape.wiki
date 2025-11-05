@@ -20,3 +20,12 @@ Water Cooler | Arctic Liquid Freezer III Pro 360mm | 929,99
 </body></html><!--EndFragment-->
 </body>
 </html>
+
+
+## linux
+sites
+guiafoca
+ss64
+aurelio.net
+distrowatch
+ 
